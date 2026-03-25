@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "global-nomad"
+version = "0.1.1"
+authors = [
+  { name="Sahas", email="sahas@shimpi.dev" },
+]
+description = "The ultimate relocation and country data CLI"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "requests",
+    "colorama",
+    "ascii-magic",
+    "Pillow",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+global-nomad = "main:main"
